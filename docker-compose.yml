@@ -1,0 +1,12 @@
+# Local Redis 7 and MongoDB 7 services for Quizora development and scaling tests.
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"

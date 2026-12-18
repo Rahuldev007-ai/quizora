@@ -1,0 +1,26 @@
+/* Design tokens for Quizora: colors, typography, radius, and spacing scale. */
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --text: #1c1b19;
+  --muted: #7a746b;
+  --border: #e6dfd3;
+  --accent: #a8845a;
+  --accent-dark: #7d6240;
+  --success: #3f7d5a;
+  --danger: #b4443c;
+  --danger-dark: #96362f;
+  --backdrop: rgba(28, 27, 25, 0.45);
+
+  --radius: 6px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
